@@ -9,7 +9,8 @@ import os
 
 ENTRY = (
     "Pickles in a vanilla milkshake: the cold brine slices straight "
-    "through the sugar, and after 47 orders the cashier writes "
+    "through the sugar, and after 47 orders "
+    "the cashier writes "
     "'extra pickles' on my receipt before I even open my mouth."
 )
 
